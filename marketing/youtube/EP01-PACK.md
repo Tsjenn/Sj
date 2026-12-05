@@ -10,6 +10,86 @@ Steps 4–7 of the system, done for the first video.
 - **Recording:** iPad screen recording with the microphone on. About
   ten minutes of finished video; expect to record fifteen.
 
+## The automated cut (done for you — 5 December 2026)
+
+The test was run for real (see ep01/RESULTS.md) and the whole episode is
+rendered from it, with no recording needed. On-screen text replaces the voice.
+The screens are rebuilt from the test file. The AI's answers are shown word
+for word.
+
+| File (dist/youtube/) | What it is |
+|---|---|
+| ep01-silent.mp4 | The episode: 2 min 33 s, 1920×1080, captions on screen, quiet music |
+| ep01-silent.srt | Caption file (upload as English subtitles) |
+| ep01-short-1.mp4 | Short 1, 20 s, 1080×1920: the SUM that skips a row |
+| ep01-short-2.mp4 | Short 2, 25 s: the typed-over cell |
+| ep01-short-4.mp4 | Short 4, 22 s: why the Net total looked right |
+| ep01-thumb-a.png | Thumbnail |
+
+Rebuild everything: `python3.13 scripts/yt_ep01_render.py`.
+
+**Upload from the iPad YouTube app (about 3 minutes each):**
+1. Main video: title **"I Hid 3 Mistakes in a Spreadsheet. Can AI Find
+   Them?"**, thumbnail A, the description below, "No, it's not made for
+   kids", then Subtitles → upload ep01-silent.srt.
+2. Each Short: upload as its own video. Titles: "This total is wrong. Can
+   you see why? #excel", "S$500 is hiding in this cell #excel", "Two
+   mistakes. The total still looked right. #excel".
+3. Post the main video first, then one Short a day after it.
+
+**Description for the automated cut (paste):**
+
+    I hid three real spreadsheet mistakes (a SUM that skips a row, a
+    duplicate invoice and a formula typed over with a number) and asked
+    AI to find them, twice: once the way most people ask, once with a
+    reviewer's prompt.
+
+    Both found all three. The difference was care: the specific prompt
+    said what it could NOT be sure of. The answers on screen are word
+    for word. The screens are rebuilt from the test.
+
+    What was tested: Claude, reading the uploaded .xlsx with code. Not
+    tested: tools that only see a screenshot. Results may differ there.
+
+    The prompt I used (copy it):
+    You are reviewing this sales register before it goes to the finance
+    manager. Check three things and nothing else:
+    1. Does every total cover every row of data? Give the cell reference
+    and the exact range it uses.
+    2. Has any cell in a formula column been typed over with a fixed
+    number? List each one with its cell reference.
+    3. Does any invoice number appear more than once?
+    For each problem, give the cell reference and explain why it is a
+    problem. If you are not certain, say so instead of guessing.
+    Do not change the file.
+
+    The company in this video, Meridian Trading, is fictional. Never
+    upload real client names, account numbers or ID numbers to an AI tool.
+
+    Chapters
+    0:00 Three mistakes, hidden
+    0:15 Round 1: "Check this spreadsheet for errors"
+    0:42 Round 2: the reviewer's prompt
+    1:32 Checking every claim by hand
+    1:58 Why the total looked fine, and the verdict
+    2:13 The prompt to steal
+
+    #excel #claude #aitools
+
+**Tags for this cut** (ChatGPT wasn't tested, so it's left out): ai find
+errors in excel, ai spreadsheet review, excel mistakes, excel errors, claude
+ai, claude excel, ai prompts for excel, spreadsheet audit, sum formula
+error, duplicate invoice, hardcoded values excel, ai for finance, ai
+office work, ai prompt engineering, excel tips
+
+**Optional: add your voice later (7 minutes, no camera).** A real voice
+is what keeps a channel safe from YouTube's "inauthentic content" rule
+once you post every week; text-only videos are fine to start but
+shouldn't be the whole channel. To add one: open Voice Memos, read the
+on-screen captions from ep01-silent.srt in order with a 3-second pause
+between each, then email the memo to yourself (under 12 MB) and tell me
+"voice ep01". I'll fit the video to your voice.
+
 ## The answer key (do not show this on screen)
 
 | | Mistake | Where | What the right number is |
@@ -135,12 +215,14 @@ say what actually happened — never read a result you did not see.
 
 **7:00 — Why the total looked fine**
 
-> Remember I said two mistakes pull in opposite directions? The missing
-> row makes the total too low. The duplicate and the typed-over number
-> make it too high. Put together, the total is off — but not by enough
-> to make anyone look twice. That's how these survive.
+> Remember I said two mistakes pull in opposite directions? In the Net
+> column, the missing row takes off 1,675 and the duplicate adds 1,890.
+> They nearly cancel: the Net total is only 215 too high on 52,210 — not
+> enough to make anyone look twice. That's how these survive.
 
-[Screen: text overlay — "Too low: −1,675 · Too high: +1,890 and +500".]
+[Screen: text overlay — "Net: −1,675 + 1,890 = only 215 off". (The Gross
+total ends up 734.35 too high once the typed-over F18 is added; say
+that only if asked — don't add Net and Gross figures together.)]
 
 **7:45 — The verdict**
 
@@ -289,13 +371,13 @@ that loops back to the start.
 > sure. [RESULT — what it found.] Same tool, same file.
 > **Loop:** One sentence. That's the difference — I asked AI twice.
 
-**Short 4 — "Why the total looked right" (≈35 s)**
-> **Hook:** Three mistakes. The total still looked right.
-> [Screen: overlay "−1,675 / +1,890 / +500".]
-> One missing row pulls it down. A duplicate and a typed-over number
-> push it up. They nearly cancel. That's how errors survive a quick
-> glance.
-> **Loop:** Which is why three mistakes still looked right.
+**Short 4 — "Why the total looked right" (≈22 s)**
+> **Hook:** Two mistakes. The Net total still looked right.
+> [Screen: rows 11–27; then row 25 and D27; then rows 12–13.]
+> The SUM leaves out a row: minus 1,675. An invoice is entered twice:
+> plus 1,890. Together, only 215 off a total of 52,210. They nearly
+> cancel. That's how errors survive a quick glance.
+> **Loop:** Which is why two mistakes still looked right.
 
 **Short 5 — "AI points, I check" (≈25 s)**
 > **Hook:** Never trust this answer. Even when it's right.

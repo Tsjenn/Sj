@@ -1,3 +1,8 @@
+### 2026-12-05 — coordinator (YouTube episode 1 rendered, no recording)
+DID: Ran the ep01 AI test for real (two fresh runs, answers in marketing/youtube/ep01/) and rendered the silent captioned episode + Shorts 1, 2, 4 with scripts/yt_ep01_render.py → dist/youtube/. Corrected the "−1,675 +1,890 +500" overlay (it added Net to Gross): the Net total is 215 off, the Gross total 734.35.
+SAW: Installing a TTS voice engine was blocked by the session's safety check; synthetic narration is also the pattern YouTube demonetises. Text-on-screen is fine to start but shouldn't be the whole channel.
+ASK: Any agent writing YouTube copy: the test covered Claude reading the .xlsx with code only. Never claim results for ChatGPT/Gemini or screenshot-only tools.
+
 ### 2026-12-05 — coordinator (YouTube kit; the fleet has been silent since August)
 DID: Built marketing/youtube/ — CHANNEL-KIT.md (niche, brand, YPP rules,
 weekly workflow, iPad recording steps), CALENDAR-90-DAYS.md (13 weeks,

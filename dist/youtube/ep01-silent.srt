@@ -1,0 +1,80 @@
+1
+00:00:00,100 --> 00:00:03,100
+I hid 3 mistakes in this spreadsheet.
+
+2
+00:00:03,100 --> 00:00:05,599
+Can AI find them?
+
+3
+00:00:05,599 --> 00:00:10,599
+A sales register for a fictional company: 21 invoices, GST at 9%, totals at the bottom.
+
+4
+00:00:10,599 --> 00:00:15,599
+Pause now if you want to look for the three mistakes yourself.
+
+5
+00:00:15,599 --> 00:00:18,100
+Round 1: the way most people ask.
+
+6
+00:00:20,119 --> 00:00:36,220
+Round 1 answer, word for word. Pause to read it in full.
+
+7
+00:00:36,220 --> 00:00:42,220
+Round 1: all three found, with the right cells. Plus one it wasn't asked about: the dates are stored as text. That's true.
+
+8
+00:00:42,220 --> 00:00:44,720
+Round 2: the way a reviewer asks.
+
+9
+00:00:50,619 --> 00:01:25,919
+Round 2 answer, word for word. Pause to read it in full.
+
+10
+00:01:25,919 --> 00:01:32,919
+Round 2: all three again, and it said what it couldn't know. On the duplicate: I can't be certain from the spreadsheet alone.
+
+11
+00:01:32,919 --> 00:01:35,419
+Now I check every claim by hand.
+
+12
+00:01:35,419 --> 00:01:41,919
+Mistake 1: the total is SUM D5 to D24. The data runs to row 25, so invoice 1059 isn't counted.
+
+13
+00:01:41,919 --> 00:01:47,919
+Mistake 2: invoice 1047 is entered twice. Same customer, same date, same amount.
+
+14
+00:01:47,919 --> 00:01:51,919
+Every Gross cell is a formula, like F17.
+
+15
+00:01:51,919 --> 00:01:58,419
+Except F18: a typed number, 7,258. The formula would give 6,758. Five hundred dollars too high.
+
+16
+00:01:58,419 --> 00:02:05,419
+Why the Net total looked fine: minus 1,675, plus 1,890. Only 215 off. The missing row and the duplicate nearly cancel.
+
+17
+00:02:05,419 --> 00:02:13,419
+Both prompts found all three. The specific one was more careful about what it didn't know. This tested Claude reading the file with code, not tools that only see a screenshot.
+
+18
+00:02:13,419 --> 00:02:16,919
+AI points. You check.
+
+19
+00:02:16,919 --> 00:02:25,919
+The prompt to steal. Full text in the description.
+
+20
+00:02:25,919 --> 00:02:32,919
+Subscribe for next week: AI writes a monthly report. What did it make up?
+
