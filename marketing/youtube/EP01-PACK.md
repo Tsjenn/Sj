@@ -28,14 +28,23 @@ for word.
 
 Rebuild everything: `python3.13 scripts/yt_ep01_render.py`.
 
-**Upload from the iPad YouTube app (about 3 minutes each):**
-1. Main video: title **"I Hid 3 Mistakes in a Spreadsheet. Can AI Find
-   Them?"**, thumbnail A, the description below, "No, it's not made for
-   kids", then Subtitles → upload ep01-silent.srt.
-2. Each Short: upload as its own video. Titles: "This total is wrong. Can
-   you see why? #excel", "S$500 is hiding in this cell #excel", "Two
-   mistakes. The total still looked right. #excel".
-3. Post the main video first, then one Short a day after it.
+**Upload from the iPad (about 10 minutes the first time):**
+1. Save each video to Photos: in the Claude app, open the file → Share →
+   Save Video. Save the thumbnail image the same way.
+2. One-time: verify the channel at youtube.com/verify (a phone code).
+   Without it YouTube won't accept a custom thumbnail.
+3. Main video, in the YouTube app: + → Video → ep01-silent. Title **"I Hid 3
+   Mistakes in a Spreadsheet. Can AI Find Them?"**, the description below,
+   audience "No, it's not made for kids". Publish.
+4. Thumbnail and subtitles: open studio.youtube.com in Safari, tap aA →
+   Request Desktop Website. Content → the video → upload thumbnail A;
+   Subtitles → English → Upload file → ep01-silent.srt (choose "with
+   timing"). The phone apps may not offer a caption-file upload, so use
+   Safari for this step.
+5. Each Short: in the YouTube app, + → Short → pick the file. Titles: "This
+   total is wrong. Can you see why? #excel", "S$500 is hiding in this
+   cell #excel", "Two mistakes. The Net total still looked right. #excel".
+6. Post the main video first, then one Short a day after it.
 
 **Description for the automated cut (paste):**
 
