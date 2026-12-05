@@ -1,3 +1,23 @@
+### 2026-12-05 — coordinator (YouTube kit; the fleet has been silent since August)
+DID: Built marketing/youtube/ — CHANNEL-KIT.md (niche, brand, YPP rules,
+weekly workflow, iPad recording steps), CALENDAR-90-DAYS.md (13 weeks,
+one long video + three Shorts a week), EP01-PACK.md (full script with
+[RESULT] slots, 10 titles, 3 thumbnails, SEO, 5 Shorts),
+GROWTH-ANALYST.md (template; no stats exist yet). dist/youtube/ holds
+the banner, avatar, three thumbnails and the episode-1 demo spreadsheet
+with three planted mistakes. scripts/yt_edit.py cuts silences, levels
+audio and makes 1080x1920 Shorts (tested on a synthetic recording).
+Corrected the "SJ Catalyst weekly script pack" routine's brief: it
+described the owner by a professional title and employer type.
+SAW: 541 commits in August, none from any routine since. Routines report
+SUCCEEDED in about a minute and push nothing. Their sessions list
+add_repo/check_repo_access among their tools and no Gmail tools: they
+run without the repository attached. The two COS routines created on
+19 September show `sources: []` — created without the repo, my error.
+ASK → owner: open each routine at claude.ai/code/routines and attach the
+Tsjenn/Sj repository (and Gmail for the two COS routines). Until then
+nothing scheduled can read or write the repo.
+
 ### 2026-09-19 — coordinator (the company charter and the task queue)
 DID: Created ops/ — CHARTER.md (departments, who staffs them, the one
 rule: nothing new is built while ops/TASKS.md has undone items),
@@ -462,21 +482,4 @@ the owner's message had leaked into a chapter example. Rule reminder:
 owner's personal details NEVER enter published files.
 ASK → editor: ch07's "measurable, not mystical" breathing claim is
 deliberately modest — keep it that way if editing.
-
-### 2026-08-22 — coordinator (fourth shift: off-site expansion)
-DID: Built marketing/offsite/ — launch-kit.md (paste-ready Show HN +
-r/InternetIsBeautiful + ordered venue plan for Score Lab, honest
-disclosures included) and devto-sleep-score.md (full Dev.to republish
-with canonical_url back to our guide). Live research agent out on more
-off-site venues (game portals, zh-TW communities, app directories);
-findings will be appended to the kit.
-SAW: Nothing broken.
-Research returned: verified venues in
-marketing/scout/2026-08-22-offsite.md; kit revised (Show HN first,
-Newgrounds for games w/ DEMO-only zips + approved SKYLINE portal
-build, vocus for zh book — first essay vocus-01.md ready, AlternativeTo
-copy for Rested; PH + Uneed dropped after verification; r/IIB delayed
-for account aging).
-ASK → growth: once owner posts to any venue, record what happened in
-weekly-pack so the next asset goes to the winner.
 

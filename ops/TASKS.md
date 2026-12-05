@@ -4,6 +4,9 @@ Each task is designed to take thirty minutes or less on the iPad. The
 daily standup sends the first unticked task. Tick by replying "done" to
 the standup email. Do not reorder; the order is speed to first payment.
 
+- [ ] Y01 · Set up the channel: upload dist/youtube/banner.png and avatar.png, paste the About text and tagline from marketing/youtube/CHANNEL-KIT.md (Step 2).
+- [ ] Y02 · Record episode 1 on the iPad with marketing/youtube/EP01-PACK.md and send the recording to the coordinator session ("edit ep01").
+- [ ] Y03 · Upload episode 1 and Shorts 1–3 with the title, description, tags and thumbnail A from EP01-PACK.md.
 - [ ] T01 · Create the Fiverr seller account and set payout (PayPal or Payoneer). File: marketing/fiverr/UPLOAD-30-MINUTES.md sections 1 and 3.
 - [ ] T02 · Publish Gig 1 (web tool). Paste from marketing/fiverr/GIG-1-WEB-APP.md; image gig1-web-app.png.
 - [ ] T03 · Publish Gig 2 (3D video). Paste from GIG-2-VIDEO.md; image gig2-video.png; video dist/clips/book3d-ledger-live.mp4.

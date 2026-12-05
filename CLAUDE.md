@@ -187,3 +187,9 @@ Format: `- YYYY-MM-DD <role>: <what happened> → <what to do instead>`
   game6/vendor/; package_game6.py bundles it into the playables zip
   only (itch/site builds stay vanilla). API: `bridge.initialize()`
   then `bridge.platform.sendMessage("game_ready")`.
+- 2026-12-05 coordinator: Routines created with create_trigger from a
+  session carry no repository (`sources: []`) and no connectors; every
+  routine has reported SUCCEEDED since late August while pushing
+  nothing. A green last_run proves the session started, not that it
+  worked. → Check `git log` for the routine's commits, not its status;
+  routines that touch the repo must have it attached in the routines UI.
