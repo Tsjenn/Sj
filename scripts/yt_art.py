@@ -21,7 +21,7 @@ def ground(w, h):
     d.ellipse([int(w * .45), int(-h * .4), int(w * 1.3), int(h * 1.1)], fill=NAVY2)
     return Image.blend(im, glow.filter(ImageFilter.GaussianBlur(max(w, h) // 8)), .9)
 
-def sheet(w, rows, hl=None, typed=None):
+def sheet(w, rows, hl=None, typed=None, blur=False):
     """A small rendered spreadsheet. hl: {row_index: colour} rings; typed: (row, text)."""
     rh = 46; h = rh * (len(rows) + 1) + 2
     im = Image.new("RGB", (w, h), WHITE); d = ImageDraw.Draw(im)
@@ -35,6 +35,8 @@ def sheet(w, rows, hl=None, typed=None):
         for k, t in enumerate(row):
             d.text((cols[k] + 12, y + 10), t, font=f(M, 22), fill=(30, 35, 45))
     for x in cols[1:-1]: d.line([(x, 0), (x, h)], fill=GRID, width=2)
+    if blur:  # keep the shape of the table, hide the answers
+        body = im.crop((0, rh, w, h)).filter(ImageFilter.GaussianBlur(7)); im.paste(body, (0, rh)); d = ImageDraw.Draw(im)
     for i, col in (hl or {}).items():
         y = rh * (i + 1)
         d.rounded_rectangle([4, y + 3, w - 4, y + rh - 3], radius=10, outline=col, width=6)
@@ -81,7 +83,7 @@ im.save(f"{OUT}/avatar.png")
 TW, TH = 1280, 720
 # A: three red circles, "3 HIDDEN MISTAKES"
 im = ground(TW, TH); d = ImageDraw.Draw(im)
-s = sheet(760, ROWS, hl={1: RED, 2: RED, 3: RED, 4: RED})
+s = sheet(760, ROWS, hl={1: RED, 3: RED, 4: RED}, blur=True)
 shadow_paste(im, s, (480, 410))
 outlined(d, (50, 60), "3 HIDDEN", f(B, 112), WHITE)
 outlined(d, (50, 185), "MISTAKES", f(B, 112), RED)

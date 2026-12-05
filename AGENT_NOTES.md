@@ -12,8 +12,9 @@ described the owner by a professional title and employer type.
 SAW: 541 commits in August, none from any routine since. Routines report
 SUCCEEDED in about a minute and push nothing. Their sessions list
 add_repo/check_repo_access among their tools and no Gmail tools: they
-run without the repository attached. The two COS routines created on
-19 September show `sources: []` — created without the repo, my error.
+appear to run without the repository attached (no work on any branch:
+only the default branch and main exist). The two COS routines created
+on 19 September show `sources: []` — created without the repo, my error.
 ASK → owner: open each routine at claude.ai/code/routines and attach the
 Tsjenn/Sj repository (and Gmail for the two COS routines). Until then
 nothing scheduled can read or write the repo.

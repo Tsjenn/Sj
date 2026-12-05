@@ -93,39 +93,49 @@ reports every day" is the whole introduction.
 | 4–7. Script, titles, thumbnails, SEO, Shorts for episode 1 | EP01-PACK.md, thumbnails in dist/youtube/ |
 | 8. Growth analyst | GROWTH-ANALYST.md |
 
-## The workflow, every week
+## The workflow, every week (iPad only, no computer needed)
 
-1. **Monday:** the "SJ Catalyst weekly script pack" routine drafts next
-   week's full pack into your Gmail. (Its brief was corrected on
-   5 December so it never mentions your title, employer or city.)
-2. **One evening, about 30 minutes:** open the demo file, start the
-   iPad screen recording with the microphone on, and read the script
+1. **Script:** ask in this session for next week's pack ("SJ Catalyst
+   pack for week 2"). The weekly routine is set to draft one into Gmail
+   on Mondays; until it has delivered once, ask here.
+2. **Record, one evening, about 30 minutes:** open the demo file, start
+   the iPad screen recording with the microphone on, and read the script
    while you do the task on screen. Say what actually happens at every
    [RESULT] slot — never read a result you did not see.
-3. **Send the recording here.** It is edited for you: long silences
-   cut, audio levelled, the three Shorts cut at 1080×1920 with the hook
-   on screen, and the chapter times set. YouTube writes the captions
-   itself; check them once before publishing.
-4. **Upload** in the YouTube app with the title, description, tags and
-   thumbnail from the pack. YouTube's "altered or synthetic content"
-   question is about realistic fake people, places or events; a real
-   screen recording in your own voice is not that, so the answer is no.
-   Read the question each time in case YouTube changes it.
-5. **Every second Sunday:** paste the Studio numbers into the growth
-   analyst prompt.
+3. **Pick the title and thumbnail after recording.** Some titles and
+   thumbnails only fit certain results (EP01-PACK.md marks them).
+4. **Upload straight from the iPad** in the YouTube app: choose the
+   recording from Photos, use the app's trim to cut the start and end,
+   paste the title, description and tags, and set the thumbnail.
+   YouTube's "altered or synthetic content" question is about realistic
+   fake people, places or events; a real screen recording in your own
+   voice is not that, so the answer is no. Read the question each time
+   in case YouTube changes it. YouTube writes the captions itself.
+5. **Shorts:** in the YouTube app, open your published video and use
+   "Create → Edit into a Short" on the three moments EP01-PACK.md names.
+   Add the hook line as on-screen text.
+6. **Every second Sunday:** paste the Studio numbers into the growth
+   analyst prompt (GROWTH-ANALYST.md).
+
+**Optional, once a way to get the recording to this session is proven:**
+scripts/yt_edit.py cuts long silences, levels the sound and makes the
+Shorts at 1080×1920 with the hook on screen. A ten-minute recording is
+hundreds of megabytes, far past Gmail's 25 MB limit, so do not rely on
+this until a transfer has worked once.
 
 ## Recording on the iPad (once, then it's habit)
 
 1. Settings → Control Centre → add **Screen Recording**.
 2. Open the demo file (dist/youtube/ep01-meridian-sales-register.xlsx)
-   in Numbers or Excel, and the AI tool in Safari or its app.
+   in Numbers or Excel, and the AI tool in Safari or its app. Upload
+   that same file to the AI tool — it already holds calculated values,
+   so the tool reads real numbers.
 3. Swipe down to Control Centre, **press and hold** the record button,
    turn **Microphone On**, tap Start Recording.
 4. Read the script while you work. Pause as long as you like between
    sections; long silences are cut in the edit.
-5. Stop from Control Centre. The video lands in Photos. Send it here
-   (AirDrop to a computer, or upload to Google Drive and share the
-   link) and say "edit ep01".
+5. Stop from Control Centre. The video lands in Photos, ready to upload
+   from the YouTube app.
 
 A quiet room and the iPad's own microphone are enough to start. Turn on
 Do Not Disturb so no notification lands in the recording.

@@ -2,8 +2,9 @@
 
 Steps 4–7 of the system, done for the first video.
 
-- **Demo file:** dist/youtube/ep01-meridian-sales-register.xlsx (open it
-  in Numbers or Excel on the iPad, or upload it to the AI tool).
+- **Demo file:** dist/youtube/ep01-meridian-sales-register.xlsx. Open it
+  in Numbers or Excel on the iPad and upload the same file to the AI
+  tool; it holds calculated values, so the tool reads real numbers.
 - **Tool:** one AI tool you already use (ChatGPT, Claude or Gemini).
   Comparing three tools is week 6, not this week.
 - **Recording:** iPad screen recording with the microphone on. About
@@ -190,19 +191,26 @@ checking by hand, that lands at roughly eight to ten minutes.
 9. Stop Asking AI to "Check for Errors"
 10. How to Make AI Find Mistakes in Your Spreadsheet
 
-Use title 1. Title 9 is the fallback if click-through is low after a
-week (see GROWTH-ANALYST.md).
+**Choose after recording.** Titles 1, 2, 6, 7, 8 and 10 fit any result.
+Titles 3, 5 and 9 fit only if the AI missed something; title 4 fits
+only if the specific prompt found more than the vague one. Default to
+title 1. If click-through is low after a week, switch to another title
+that fits what happened (see GROWTH-ANALYST.md).
 
 **Three thumbnail concepts (rendered in dist/youtube/):**
 
 | File | Main image | Text (3–4 words) | Colours | Emotion |
 |---|---|---|---|---|
-| ep01-thumb-a.png | The spreadsheet with three red circles | "3 HIDDEN MISTAKES" | Dark navy, white, red | Curiosity — "where?" |
+| ep01-thumb-a.png | The spreadsheet, blurred, with three red rings | "3 HIDDEN MISTAKES" | Dark navy, white, red | Curiosity — "where?" |
 | ep01-thumb-b.png | Two chat bubbles: "Check for errors" (red ✗) vs the long prompt (green ✓) | "ONE SENTENCE" | Navy, red, green | Surprise |
 | ep01-thumb-c.png | Cell F18 magnified with "7,258 ≠ 6,758" | "AI MISSED THIS?" | Amber on navy | Suspense |
 
-Start with A. YouTube's thumbnail test (Test & Compare) can run A, B
-and C against each other once the channel has it.
+**Choose after recording.** A fits any result; its table is blurred so
+it doesn't give away the answers before viewers play along. B fits only
+if the specific prompt found more than the vague one. C fits only if
+the AI missed the typed-over cell. Start with A unless the recording
+earns B or C. YouTube's thumbnail test (Test & Compare) can run them
+against each other once the channel has it.
 
 ## Step 6 — SEO description, tags, hashtags, chapters
 
@@ -273,7 +281,7 @@ that loops back to the start.
 > the formula bar.
 > **Loop:** Now look at the cell again. Five hundred dollars.
 
-**Short 3 — "One sentence changes what AI finds" (≈40 s)**
+**Short 3 — "One sentence changes what AI finds" (≈40 s)** — use only if the two prompts gave different results; otherwise use Short 4.
 > **Hook:** I asked AI the same thing twice.
 > [Screen: prompt 1 and its answer, then prompt 2 and its answer.]
 > First: "check this for errors." [RESULT — what it found.] Second: I
@@ -296,5 +304,6 @@ that loops back to the start.
 > I believed it. AI points. You check.
 > **Loop:** Because the one time you don't check — never trust this answer.
 
-Shorts 1, 2 and 3 are this week's three; 4 and 5 are spares for weeks
-when the long video runs late.
+Shorts 1, 2 and 3 are this week's three (4 replaces 3 if the prompts
+gave the same result); 5 is a spare. Make each one in the YouTube app
+with "Edit into a Short" on the matching moment of the published video.
