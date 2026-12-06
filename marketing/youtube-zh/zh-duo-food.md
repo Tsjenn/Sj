@@ -1,8 +1,8 @@
 # 小雅 × 阿星：全世界最有营养的食物
 
-File: dist/youtube-zh/zh-duo-food.mp4 (1080×1920, 54 s, speech bubbles +
+File: dist/youtube-zh/zh-duo-food.mp4 (1080×1920, 32 s, 3D-shaded characters, speech bubbles, sound effects +
 music, no voice). Rebuild: `python3.13 scripts/zh_duo_food.py`.
-Characters: 小雅 (a stylish girl who asks) and 阿星 (an AI alien who answers).
+Characters: 小雅 (a stylish girl who asks) and 阿星 (a friendly alien who answers).
 Both are original designs drawn in code.
 
 **Title:** 全世界最有营养的食物？西兰花只排第94！#科普 #shorts
